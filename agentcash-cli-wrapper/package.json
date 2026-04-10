@@ -1,0 +1,32 @@
+{
+  "name": "agentcash-cli-wrapper",
+  "version": "1.0.0",
+  "description": "Enhanced CLI wrapper for Agentcash with history, favorites, and batch operations",
+  "main": "index.js",
+  "bin": {
+    "acw": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "agentcash",
+    "cli",
+    "wrapper",
+    "api",
+    "x402"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.12",
+    "conf": "^12.0.0",
+    "ora": "^8.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
